@@ -156,3 +156,5 @@ The answer type is not fixed. Rust accepts any type that implements `Display`, G
 |-----|-------|--------|--------|--------|------|----|
 | [01](./01/README.md) | Dusty Shed | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [02](./02/README.md) | Fulminating Farmland | ⭐ | ⭐ | ✅ | ✅ | ✅ |
+| [03](./03/README.md) | Foggy Forest | ⭐ | ⭐ | ✅ | ✅ | ✅ |
+| [04](./04/README.md) | Perilous Pier | ⭐ | ⭐ | ✅ | ✅ | ✅ |

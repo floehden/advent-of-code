@@ -19,6 +19,10 @@ use std::time::Instant;
 mod day01;
 #[path = "02/solution.rs"]
 mod day02;
+#[path = "03/solution.rs"]
+mod day03;
+#[path = "04/solution.rs"]
+mod day04;
 
 /// A solver takes the raw input and returns the answer (`None` = not solved yet).
 type Solver = fn(&str) -> Result<Option<String>, String>;
@@ -36,6 +40,8 @@ fn solvers(day: u32) -> Option<[Solver; 2]> {
     match day {
         1 => Some([solver!(day01::part1), solver!(day01::part2)]),
         2 => Some([solver!(day02::part1), solver!(day02::part2)]),
+        3 => Some([solver!(day03::part1), solver!(day03::part2)]),
+        4 => Some([solver!(day04::part1), solver!(day04::part2)]),
         _ => None,
     }
 }
