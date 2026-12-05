@@ -158,3 +158,4 @@ The answer type is not fixed. Rust accepts any type that implements `Display`, G
 | [02](./02/README.md) | Fulminating Farmland | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [03](./03/README.md) | Foggy Forest | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [04](./04/README.md) | Perilous Pier | ⭐ | ⭐ | ✅ | ✅ | ✅ |
+| [05](./05/README.md) | Rhythmic Factory | ⭐ | ⭐ | ✅ | ✅ | ✅ |
