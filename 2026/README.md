@@ -37,7 +37,7 @@ You can also run a single command from PowerShell without opening a shell, e.g. 
 | Argument | Meaning | Default |
 |----------|---------|---------|
 | `day` | Day number (1–25) | required |
-| `-i`, `--input` | Path to the puzzle input | `<day>/input.txt`, e.g. `01/input.txt` |
+| `-i`, `--input` | Path to the puzzle input | `<day>/input.txt` in the `2026` folder, e.g. `01/input.txt`, from any working directory |
 | `-o`, `--output` | File to write the results to. Missing folders are created. | none (prints only) |
 | `-p`, `--part` | Run only part 1 or part 2 | both parts |
 
@@ -159,3 +159,4 @@ The answer type is not fixed. Rust accepts any type that implements `Display`, G
 | [03](./03/README.md) | Foggy Forest | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [04](./04/README.md) | Perilous Pier | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [05](./05/README.md) | Rhythmic Factory | ⭐ | ⭐ | ✅ | ✅ | ✅ |
+| [06](./06/README.md) | Obscured Airfield | ⭐ | ⭐ | ✅ | ✅ | ✅ |

@@ -16,6 +16,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strconv"
 	"strings"
 	"time"
@@ -25,6 +26,7 @@ import (
 	day03 "aoc2026/03"
 	day04 "aoc2026/04"
 	day05 "aoc2026/05"
+	day06 "aoc2026/06"
 )
 
 // Solver takes the raw input and returns the answer (nil = not solved yet).
@@ -47,6 +49,7 @@ var solvers = map[int][2]Solver{
 	3: {wrap(day03.Part1), wrap(day03.Part2)},
 	4: {wrap(day04.Part1), wrap(day04.Part2)},
 	5: {wrap(day05.Part1), wrap(day05.Part2)},
+	6: {wrap(day06.Part1), wrap(day06.Part2)},
 }
 
 type options struct {
@@ -102,6 +105,18 @@ func parseArgs(args []string) (options, error) {
 	return opts, nil
 }
 
+// sourceDir returns the folder this file was compiled from (the 2026 folder),
+// so the default input is found from any working directory, like Rust's
+// CARGO_MANIFEST_DIR. Falls back to the current directory if the path is not
+// known (e.g. a binary built with -trimpath).
+func sourceDir() string {
+	_, file, _, ok := runtime.Caller(0)
+	if !ok || !filepath.IsAbs(file) {
+		return "."
+	}
+	return filepath.Dir(file)
+}
+
 func run() error {
 	opts, err := parseArgs(os.Args[1:])
 	if err != nil {
@@ -114,7 +129,7 @@ func run() error {
 
 	inputPath := opts.input
 	if inputPath == "" {
-		inputPath = filepath.Join(fmt.Sprintf("%02d", opts.day), "input.txt")
+		inputPath = filepath.Join(sourceDir(), fmt.Sprintf("%02d", opts.day), "input.txt")
 	}
 	raw, err := os.ReadFile(inputPath)
 	if err != nil {
