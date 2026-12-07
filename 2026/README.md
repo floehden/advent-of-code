@@ -160,3 +160,4 @@ The answer type is not fixed. Rust accepts any type that implements `Display`, G
 | [04](./04/README.md) | Perilous Pier | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [05](./05/README.md) | Rhythmic Factory | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [06](./06/README.md) | Obscured Airfield | ⭐ | ⭐ | ✅ | ✅ | ✅ |
+| [07](./07/README.md) | Lava Flows | ⭐ | ⭐ | ✅ | ✅ | ✅ |

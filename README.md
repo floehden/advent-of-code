@@ -80,7 +80,7 @@ To run a solution, log in at [adventofcode.com](https://adventofcode.com/), open
 |------|------|-----------|
 | 2022 | 01–08 | Python |
 | 2023 | 01, 02, 04, 05 | Python |
-| 2026 | 01–04, both parts | Python, Rust, Go |
+| 2026 | 01–07, both parts | Python, Rust, Go |
 
 ## Author
 
