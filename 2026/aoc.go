@@ -29,6 +29,7 @@ import (
 	day06 "aoc2026/06"
 	day07 "aoc2026/07"
 	day08 "aoc2026/08"
+	day09 "aoc2026/09"
 )
 
 // Solver takes the raw input and returns the answer (nil = not solved yet).
@@ -54,6 +55,7 @@ var solvers = map[int][2]Solver{
 	6: {wrap(day06.Part1), wrap(day06.Part2)},
 	7: {wrap(day07.Part1), wrap(day07.Part2)},
 	8: {wrap(day08.Part1), wrap(day08.Part2)},
+	9: {wrap(day09.Part1), wrap(day09.Part2)},
 }
 
 type options struct {

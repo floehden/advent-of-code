@@ -162,3 +162,4 @@ The answer type is not fixed. Rust accepts any type that implements `Display`, G
 | [06](./06/README.md) | Obscured Airfield | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [07](./07/README.md) | Lava Flows | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [08](./08/README.md) | Word Pass | ⭐ | ⭐ | ✅ | ✅ | ✅ |
+| [09](./09/README.md) | Peaceful Parlor | ⭐ | ⭐ | ✅ | ✅ | ✅ |
