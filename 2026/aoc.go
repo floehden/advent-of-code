@@ -30,6 +30,7 @@ import (
 	day07 "aoc2026/07"
 	day08 "aoc2026/08"
 	day09 "aoc2026/09"
+	day10 "aoc2026/10"
 )
 
 // Solver takes the raw input and returns the answer (nil = not solved yet).
@@ -47,15 +48,16 @@ func wrap[T any](f func(string) (*T, error)) Solver {
 }
 
 var solvers = map[int][2]Solver{
-	1: {wrap(day01.Part1), wrap(day01.Part2)},
-	2: {wrap(day02.Part1), wrap(day02.Part2)},
-	3: {wrap(day03.Part1), wrap(day03.Part2)},
-	4: {wrap(day04.Part1), wrap(day04.Part2)},
-	5: {wrap(day05.Part1), wrap(day05.Part2)},
-	6: {wrap(day06.Part1), wrap(day06.Part2)},
-	7: {wrap(day07.Part1), wrap(day07.Part2)},
-	8: {wrap(day08.Part1), wrap(day08.Part2)},
-	9: {wrap(day09.Part1), wrap(day09.Part2)},
+	1:  {wrap(day01.Part1), wrap(day01.Part2)},
+	2:  {wrap(day02.Part1), wrap(day02.Part2)},
+	3:  {wrap(day03.Part1), wrap(day03.Part2)},
+	4:  {wrap(day04.Part1), wrap(day04.Part2)},
+	5:  {wrap(day05.Part1), wrap(day05.Part2)},
+	6:  {wrap(day06.Part1), wrap(day06.Part2)},
+	7:  {wrap(day07.Part1), wrap(day07.Part2)},
+	8:  {wrap(day08.Part1), wrap(day08.Part2)},
+	9:  {wrap(day09.Part1), wrap(day09.Part2)},
+	10: {wrap(day10.Part1), wrap(day10.Part2)},
 }
 
 type options struct {
