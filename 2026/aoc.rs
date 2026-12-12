@@ -37,6 +37,8 @@ mod day09;
 mod day10;
 #[path = "11/solution.rs"]
 mod day11;
+#[path = "12/solution.rs"]
+mod day12;
 
 /// A solver takes the raw input and returns the answer (`None` = not solved yet).
 type Solver = fn(&str) -> Result<Option<String>, String>;
@@ -63,6 +65,7 @@ fn solvers(day: u32) -> Option<[Solver; 2]> {
         9 => Some([solver!(day09::part1), solver!(day09::part2)]),
         10 => Some([solver!(day10::part1), solver!(day10::part2)]),
         11 => Some([solver!(day11::part1), solver!(day11::part2)]),
+        12 => Some([solver!(day12::part1), solver!(day12::part2)]),
         _ => None,
     }
 }
