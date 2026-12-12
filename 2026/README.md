@@ -164,3 +164,4 @@ The answer type is not fixed. Rust accepts any type that implements `Display`, G
 | [08](./08/README.md) | Word Pass | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [09](./09/README.md) | Peaceful Parlor | ⭐ | ⭐ | ✅ | ✅ | ✅ |
 | [10](./10/README.md) | Icy Expanse | ⭐ | ⭐ | ✅ | ✅ | ✅ |
+| [11](./11/README.md) | Sprawling Warehouse | ⭐ | ⭐ | ✅ | ✅ | ✅ |
